@@ -22,6 +22,8 @@ window.settings.slider(name, min, max, amount, initial, heading);
 
 `heading` refers to the heading under which the slider will appear. This must be a `String`. If a heading with that name already exists, the slider will be put under it. If no such heading exists yet, a new heading with that name will be created and the slider will be put under it.
 
+The function returns a `jQuery` value which is a reference to the slider element. This return value is usually not needed and can be ignored.
+
 # Event
 
 When either the increase or decrease button is clicked, the `onSettingsSliderClick` event is emitted. This event can be subscribed to in the `init` function of an addon and passes four arguments to callbacks. An example is shown below.
