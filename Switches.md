@@ -10,7 +10,7 @@ Switches can be created using the `switch()` function.
 window.settings.switch(name, heading);
 ```
 
-`name` refers to the name of the switch. This must be a unique `String`. If a switch or toggle with that name already exists, the function will return that switch or toggle instead of creating a new one.
+`name` refers to the name of the switch. This must be a unique `String`. If a setting with that name already exists, the function will return that setting instead of creating a new one.
 
 `heading` refers to the heading under which the switch will appear. This must be a `String`. If a heading with that name already exists, the switch will be put under it. If no such heading exists yet, a new heading with that name will be created and the switch will be put under it.
 
