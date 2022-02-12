@@ -10,7 +10,7 @@ Toggles can be created using the `toggle()` function.
 window.settings.toggle(name, values, heading);
 ```
 
-`name` refers to the name of the toggle. This must be a unique `String`. If a toggle with that name already exists, the function will return that toggle instead of creating a new one.
+`name` refers to the name of the toggle. This must be a unique `String`. If a setting with that name already exists, the function will return that setting instead of creating a new one.
 
 `values` refers to the set of possible values that the toggle can have. This must be an array of `String`s or `number`s. There is no maximum limit on the number of elements in the array, but there must be at least 1 element. Duplicate entries are also permitted, but are not recommended as they might confuse users.
 
