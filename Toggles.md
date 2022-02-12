@@ -12,7 +12,7 @@ window.settings.toggle(name, values, heading);
 
 `name` refers to the name of the toggle. This must be a unique `String`. If a toggle with that name already exists, the function will return that toggle instead of creating a new one.
 
-`values` refers to the set of possible values that the toggle can have. This must be an array of `String`s or `number`s. There is maximum limit on the number of elements in the array, but there must be at least 1 element. Duplicate entries are also permitted, but are not recommended as they might confuse users.
+`values` refers to the set of possible values that the toggle can have. This must be an array of `String`s or `number`s. There is no maximum limit on the number of elements in the array, but there must be at least 1 element. Duplicate entries are also permitted, but are not recommended as they might confuse users.
 
 `heading` refers to the heading under which the toggle will appear. This must be a `String`. If a heading with that name already exists, the toggle will be put under it. If no such heading exists yet, a new heading with that name will be created and the toggle will be put under it.
 
