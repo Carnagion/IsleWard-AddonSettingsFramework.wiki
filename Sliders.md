@@ -10,7 +10,7 @@ Sliders can be created using the `slider()` function.
 window.settings.slider(name, min, max, amount, initial, heading);
 ```
 
-`name` refers to the name of the slider. This must be a unique `String`. If a slider with that name already exists, the function will return that slider instead of creating a new one.
+`name` refers to the name of the slider. This must be a unique `String`. If a setting with that name already exists, the function will return that setting instead of creating a new one.
 
 `min` refers to the minimum possible value of the slider. This must be a `number` less than `max`.
 
