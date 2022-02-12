@@ -32,7 +32,7 @@ let addon =
             settings.heading("Heading 1");
             settings.toggle("Toggle 1", ["Value 1", "Value 2", "Value 3"], "Heading 1");
             settings.switch("Switch 1", "Heading 1");
-            settings.slider("Slider 1", "Heading 1", 0, 100, 10, 50);
+            settings.slider("Slider 1", 0, 100, 10, 50, "Heading 1");
         },
     };
 // Register the addon
