@@ -6,7 +6,7 @@ As long as the framework is installed, all other loaded addons have access to it
 
 The framework contains a number of functions, all located in the `window.settings` object. This value can be accessed from anywhere, and is set in the `init` function of the framework, which  runs when addons are initialised.
 
-The framework's functions can be called anytime after `window.settings` is initialised; however, there will be no effect if the options menu UI has not been created yet. For this reason, it is best to call the framework's functions inside a callback event to `onGetPlayer` or any other such event that is fired only after the options menu UI has been created.
+The framework's functions can be called anytime after `window.settings` is initialised; however, there will be no effect if the options menu UI has not been created yet. For this reason, it is best to call the framework's functions inside a callback event to `onOpenOptions` or any other such event that is fired only after the options menu UI has been created.
 
 The example shown below hooks up to the `onGetPlayer` event and adds a few settings once the framework has been initialised.
 ```javascript
@@ -17,9 +17,9 @@ let addon =
         init: function(events)
         {
             // Hook up to the onGetPlayer event
-            events.on("onGetPlayer", this.onGetPlayer.bind(this));
+            events.on("onOpenOptions", this.onOpenOptions.bind(this));
         },
-        onGetPlayer: function(player)
+        onOpenOptions: function()
         {
             let settings = window.settings;
             // If window.settings is not initialised, the framework hasn't initialised yet, which could indicate a potential problem
