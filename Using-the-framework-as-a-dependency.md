@@ -8,7 +8,7 @@ The framework contains a number of functions, all located in the `window.setting
 
 The framework's functions can be called anytime after `window.settings` is initialised; however, there will be no effect if the options menu UI has not been created yet. For this reason, it is best to call the framework's functions inside a callback event to `onOpenOptions` or any other such event that is fired only after the options menu UI has been created.
 
-The example shown below hooks up to the `onGetPlayer` event and adds a few settings once the framework has been initialised.
+The example shown below hooks up to the `onOpenOptions` event and adds a few settings once the framework has been initialised.
 ```javascript
 // Declare the addon and its functions
 let addon =
